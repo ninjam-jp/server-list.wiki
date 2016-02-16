@@ -6,7 +6,7 @@
     - 付属するパッケージ管理の `npm` で、web関連のライブラリをまとめた環境構築を簡単に行える。
 - [Git](https://git-scm.com/) バージョン管理
     - Gitについて詳しいチュートリアル [サルでもわかるGit入門](http://www.backlog.jp/git-guide/)
-- [GitHub] ソフトウェア開発プロジェクトのための共有ウェブサービス (※要アカウント作成)
+- [GitHub](https://github.com/) ソフトウェア開発プロジェクトのための共有ウェブサービス (※要アカウント作成)
     - [GitHub Desktop](https://desktop.github.com/) GitHub と連携して Git を使うためのデスクトップアプリ
 - テキスト Editor いずれか一つ ... Atomの起動速度が不満なら他を検討。但し、プラグインを入れすぎると重たくなるのはどれも同じ。
     - [Atom](https://atom.io/) GitHub制
