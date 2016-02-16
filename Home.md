@@ -22,6 +22,28 @@
       README等の記述に用いるGitHub標準が Markdown書式なので、あると便利。
     - minimap -- 標準でなければプラグインに大抵ある。
 
+
+### Windowsでのパッケージ管理を使った環境構築方法
+
+- [Chocolately](https://chocolatey.org/) を導入しておくと、サイトを探してインストールといった手間がかからない
+
+#### Chocolatey のインストール
+
+管理者でPowerShellを開く
+```powershell
+iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))
+```
+
+PATH設定を済ませた後、管理者コンソールから
+```cmd
+> choco install nodejs
+> choco install git
+> choco install github
+> choco install atom
+> choco install brackets
+> choco install visualstudiocode
+```
+
 ## ワークフロー
 
 TODO: ファイル編集からデプロイ(GitHubへ反映、サーバへの公開)迄の一連の手順を自動化する為の方法を書く
